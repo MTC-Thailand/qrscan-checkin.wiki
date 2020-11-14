@@ -1,0 +1,1 @@
+A note to the firestore [API client documentation](https://googleapis.dev/python/firestore/latest/client.html).
